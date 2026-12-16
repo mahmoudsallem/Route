@@ -1,4 +1,3 @@
-// Mobile menu toggle
 const mobileMenuBtn = document.getElementById("mobile-menu-btn");
 const mobileMenu = document.getElementById("mobile-menu");
 const menuIcon = mobileMenuBtn.querySelector("i");
@@ -14,7 +13,6 @@ mobileMenuBtn.addEventListener("click", () => {
   }
 });
 
-// Recipes data using local images
 window.addEventListener("load", function () {
   const recipes = [
     {
@@ -912,7 +910,6 @@ window.addEventListener("load", function () {
     document.getElementById("difficulty-badge").textContent = recipe.difficulty;
     document.getElementById("category-badge").textContent = recipe.category;
 
-    // Ingredients
     const ingredientsList = document.getElementById("ingredients-list");
     ingredientsList.innerHTML = "";
     recipe.ingredients.forEach((item, index) => {
@@ -925,7 +922,6 @@ window.addEventListener("load", function () {
       ingredientsList.appendChild(li);
     });
 
-    // Instructions
     const instructionsList = document.getElementById("instructions-list");
     instructionsList.innerHTML = "";
     recipe.instructions.forEach((step, index) => {
@@ -940,7 +936,6 @@ window.addEventListener("load", function () {
       instructionsList.appendChild(div);
     });
 
-    // Nutrition
     document.getElementById("calories-value").textContent = recipe.nutrition.calories;
     document.getElementById("protein-value").textContent = recipe.nutrition.protein;
     document.getElementById("carbs-value").textContent = recipe.nutrition.carbs;
@@ -948,7 +943,6 @@ window.addEventListener("load", function () {
     document.getElementById("fiber-value").textContent = recipe.nutrition.fiber;
     document.getElementById("sodium-value").textContent = recipe.nutrition.sodium;
 
-    // Tips
     const tipsList = document.getElementById("tips-list");
     tipsList.innerHTML = "";
     recipe.tips.forEach((tip) => {
@@ -961,7 +955,6 @@ window.addEventListener("load", function () {
       tipsList.appendChild(div);
     });
 
-    // Extended prep time warning
     const timeWarning = document.getElementById("time-warning");
     if (recipe.totalTime > 45) {
       timeWarning.classList.remove("d-none");
@@ -974,7 +967,6 @@ window.addEventListener("load", function () {
     section.scrollIntoView({ behavior: "smooth" });
   }
 
-  // Tab switching
   const tabButtons = document.querySelectorAll(".tab-button");
   const tabContents = document.querySelectorAll(".tab-content");
 
@@ -990,12 +982,10 @@ window.addEventListener("load", function () {
     });
   });
 
-  // Try Another Recipe button
   document.getElementById("try-another-btn").addEventListener("click", function () {
     const nextRecipe = getRandomRecipe();
     displayRecipe(nextRecipe);
   });
 
-  // Load initial recipe
   displayRecipe(getRandomRecipe());
 });

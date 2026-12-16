@@ -6,24 +6,18 @@
     <title>What's For Dinner</title>
     <link rel="icon" href="./images/favicon.png" />
 
-    <!-- Local Poppins Font -->
     <link rel="stylesheet" href="./fonts/fonts.css" />
 
-    <!-- Local Bootstrap 5.3.3 CSS -->
     <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css" />
 
-    <!-- Local FontAwesome CSS -->
     <link rel="stylesheet" href="./fontawesome/css/all.min.css" />
 
-    <!-- Custom Styles -->
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body class="app-bg">
-    <!-- Header -->
     <header id="header" class="bg-white shadow-sm header-border">
       <div class="container-xl px-4 py-3">
         <div class="d-flex align-items-center justify-content-between">
-          <!-- Brand -->
           <div class="d-flex align-items-center gap-3">
             <div class="brand-icon rounded-circle d-flex align-items-center justify-content-center shadow">
               <i class="fa-solid fa-utensils text-white fs-5"></i>
@@ -34,7 +28,6 @@
             </div>
           </div>
 
-          <!-- Desktop Navigation -->
           <div class="d-none d-md-flex align-items-center gap-4">
             <button type="button" class="btn btn-link nav-icon-btn p-0" aria-label="Saved Recipes">
               <i class="fa-solid fa-bookmark fs-5"></i>
@@ -52,7 +45,6 @@
             />
           </div>
 
-          <!-- Mobile Menu Button -->
           <button
             type="button"
             id="mobile-menu-btn"
@@ -63,7 +55,6 @@
           </button>
         </div>
 
-        <!-- Mobile Navigation Menu -->
         <div id="mobile-menu" class="d-none d-md-none mt-3 pt-3 mobile-menu-border">
           <div class="d-flex flex-column gap-3 pb-2">
             <button type="button" class="btn btn-link nav-icon-btn d-flex align-items-center p-0 text-decoration-none">
@@ -91,14 +82,12 @@
       </div>
     </header>
 
-    <!-- Main Content -->
     <main id="main-content" class="container-xl px-4 py-4 py-md-5">
       <section
         id="recipe-display-section"
         class="recipe-card bg-white shadow-lg overflow-hidden mb-4 d-none"
       >
         <div class="row g-0 recipe-card-row">
-          <!-- Left Column: Recipe Image & Overlays -->
           <div class="col-lg-5 position-relative recipe-image-col">
             <img
               id="recipe-image"
@@ -107,7 +96,6 @@
               alt="Creamy Spaghetti Carbonara"
             />
 
-            <!-- Rating Pill -->
             <div class="position-absolute top-0 start-0 m-3 m-md-4 bg-white rounded-pill px-3 py-2 shadow">
               <div class="d-flex align-items-center gap-2">
                 <i class="fa-solid fa-star text-warning"></i>
@@ -116,7 +104,6 @@
               </div>
             </div>
 
-            <!-- Stats Overlay -->
             <div class="position-absolute bottom-0 start-0 end-0 m-3 m-md-4 stats-overlay rounded-4 p-3 p-md-4 shadow">
               <div class="row text-center g-2">
                 <div class="col-4">
@@ -138,9 +125,7 @@
             </div>
           </div>
 
-          <!-- Right Column: Recipe Details -->
           <div class="col-lg-7 p-4 p-lg-5 recipe-details-col">
-            <!-- Title & Action Buttons -->
             <div class="d-flex flex-column flex-md-row justify-content-between align-items-start gap-3 mb-4">
               <div>
                 <div class="d-flex align-items-center gap-2 mb-2">
@@ -164,7 +149,6 @@
               </div>
             </div>
 
-            <!-- Extended Preparation Time Warning -->
             <div id="time-warning" class="time-warning-box p-3 rounded-3 mb-4 d-none">
               <div class="d-flex align-items-center">
                 <i class="fa-solid fa-triangle-exclamation text-danger fs-5 me-3"></i>
@@ -179,7 +163,6 @@
               </div>
             </div>
 
-            <!-- Tabs Navigation -->
             <div class="border-bottom mb-4 pb-2">
               <div class="row g-2 text-center">
                 <div class="col-3">
@@ -221,19 +204,16 @@
               </div>
             </div>
 
-            <!-- Tab Content: Ingredients -->
             <div id="ingredients-tab" class="tab-content tab-scroll-area">
               <div class="ingredients-box rounded-4 p-4">
                 <ul class="list-unstyled mb-0 d-flex flex-column gap-3" id="ingredients-list"></ul>
               </div>
             </div>
 
-            <!-- Tab Content: Instructions -->
             <div id="instructions-tab" class="tab-content tab-scroll-area d-none">
               <div class="d-flex flex-column gap-4" id="instructions-list"></div>
             </div>
 
-            <!-- Tab Content: Nutrition -->
             <div id="nutrition-tab" class="tab-content tab-scroll-area d-none">
               <div class="row g-3">
                 <div class="col-12 col-md-6">
@@ -305,12 +285,10 @@
               </div>
             </div>
 
-            <!-- Tab Content: Chef's Tips -->
             <div id="tips-tab" class="tab-content tab-scroll-area d-none">
               <div class="d-flex flex-column gap-3" id="tips-list"></div>
             </div>
 
-            <!-- Footer Action -->
             <div class="mt-4 pt-4 border-top">
               <button type="button" id="try-another-btn" class="btn try-another-btn text-white fw-semibold px-4 py-2 rounded-3 shadow">
                 <i class="fa-solid fa-rotate me-2"></i>Try Another Recipe
@@ -321,9 +299,7 @@
       </section>
     </main>
 
-    <!-- Local Bootstrap 5.3.3 JS -->
     <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom Script -->
     <script src="./script.js"></script>
   </body>
 </html>

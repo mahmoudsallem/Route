@@ -1,11 +1,9 @@
-/* Global Styles */
 body.app-bg {
   font-family: "Poppins", sans-serif;
   background: linear-gradient(to bottom right, #fff7ed, #fffbeb, #fefce8);
   min-height: 100vh;
 }
 
-/* Header */
 .header-border {
   border-bottom: 1px solid #ffedd5;
 }
@@ -45,7 +43,6 @@ body.app-bg {
   border: 2px solid #fdba74;
 }
 
-/* Recipe Card */
 .recipe-card {
   border-radius: 24px;
   border: 1px solid #ffedd5;
@@ -84,7 +81,6 @@ body.app-bg {
   color: #db2777;
 }
 
-/* Badges */
 .badge-easy {
   background-color: #dcfce7;
   color: #15803d;
@@ -99,7 +95,6 @@ body.app-bg {
   font-size: 0.75rem;
 }
 
-/* Action Icon Buttons */
 .action-icon-btn {
   width: 48px;
   height: 48px;
@@ -118,13 +113,11 @@ body.app-bg {
   color: #c2410c;
 }
 
-/* Time Warning */
 .time-warning-box {
   background-color: #fef2f2;
   border-left: 4px solid #ef4444;
 }
 
-/* Tabs */
 .tab-button {
   background: transparent;
   border: none;
@@ -157,7 +150,6 @@ body.app-bg {
   overflow-y: auto;
 }
 
-/* Ingredients */
 .ingredients-box {
   background: linear-gradient(to bottom right, #fff7ed, #fffbeb);
 }
@@ -177,7 +169,6 @@ body.app-bg {
   margin-top: 2px;
 }
 
-/* Instructions */
 .instruction-step-badge {
   width: 48px;
   height: 48px;
@@ -192,7 +183,6 @@ body.app-bg {
   flex-shrink: 0;
 }
 
-/* Nutrition */
 .nutrition-card {
   background-color: #f9fafb;
 }
@@ -231,7 +221,6 @@ body.app-bg {
   background-color: #fce7f3;
 }
 
-/* Chef's Tips */
 .tip-card {
   background-color: #fffbeb;
   border-left: 4px solid #fbbf24;
@@ -241,7 +230,6 @@ body.app-bg {
   color: #d97706;
 }
 
-/* Try Another Recipe Button */
 .try-another-btn {
   background: linear-gradient(to right, #f97316, #ef4444);
   border: none;
