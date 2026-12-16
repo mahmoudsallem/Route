@@ -1,0 +1,254 @@
+/* Global Styles */
+body.app-bg {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom right, #fff7ed, #fffbeb, #fefce8);
+  min-height: 100vh;
+}
+
+/* Header */
+.header-border {
+  border-bottom: 1px solid #ffedd5;
+}
+
+.mobile-menu-border {
+  border-top: 1px solid #ffedd5;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(to bottom right, #f97316, #ef4444);
+  flex-shrink: 0;
+}
+
+.nav-icon-btn {
+  color: #4b5563;
+  transition: color 0.2s ease;
+}
+
+.nav-icon-btn:hover {
+  color: #ea580c;
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border: 2px solid #fdba74;
+  cursor: pointer;
+}
+
+.profile-avatar-sm {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border: 2px solid #fdba74;
+}
+
+/* Recipe Card */
+.recipe-card {
+  border-radius: 24px;
+  border: 1px solid #ffedd5;
+}
+
+.recipe-image-col {
+  height: 400px;
+  overflow: hidden;
+}
+
+@media (min-width: 992px) {
+  .recipe-card-row {
+    height: 750px;
+  }
+
+  .recipe-image-col {
+    height: 100%;
+  }
+
+  .recipe-details-col {
+    height: 100%;
+    overflow-y: auto;
+  }
+}
+
+.stats-overlay {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+}
+
+.text-orange {
+  color: #f97316;
+}
+
+.text-pink {
+  color: #db2777;
+}
+
+/* Badges */
+.badge-easy {
+  background-color: #dcfce7;
+  color: #15803d;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.badge-category {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+/* Action Icon Buttons */
+.action-icon-btn {
+  width: 48px;
+  height: 48px;
+  background-color: #ffedd5;
+  color: #ea580c;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.action-icon-btn:hover {
+  background-color: #fed7aa;
+  color: #c2410c;
+}
+
+/* Time Warning */
+.time-warning-box {
+  background-color: #fef2f2;
+  border-left: 4px solid #ef4444;
+}
+
+/* Tabs */
+.tab-button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #6b7280;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+@media (min-width: 768px) {
+  .tab-button {
+    font-size: 1rem;
+  }
+}
+
+.tab-button:hover {
+  color: #374151;
+}
+
+.tab-button.active {
+  color: #ea580c;
+  border-bottom-color: #ea580c;
+}
+
+.tab-scroll-area {
+  height: 350px;
+  overflow-y: auto;
+}
+
+/* Ingredients */
+.ingredients-box {
+  background: linear-gradient(to bottom right, #fff7ed, #fffbeb);
+}
+
+.ingredient-badge {
+  width: 24px;
+  height: 24px;
+  background-color: #f97316;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Instructions */
+.instruction-step-badge {
+  width: 48px;
+  height: 48px;
+  background-color: #f97316;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Nutrition */
+.nutrition-card {
+  background-color: #f9fafb;
+}
+
+.nutrition-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bg-orange-soft {
+  background-color: #ffedd5;
+}
+
+.bg-blue-soft {
+  background-color: #dbeafe;
+}
+
+.bg-yellow-soft {
+  background-color: #fef9c3;
+}
+
+.bg-red-soft {
+  background-color: #fee2e2;
+}
+
+.bg-green-soft {
+  background-color: #dcfce7;
+}
+
+.bg-pink-soft {
+  background-color: #fce7f3;
+}
+
+/* Chef's Tips */
+.tip-card {
+  background-color: #fffbeb;
+  border-left: 4px solid #fbbf24;
+}
+
+.tip-icon {
+  color: #d97706;
+}
+
+/* Try Another Recipe Button */
+.try-another-btn {
+  background: linear-gradient(to right, #f97316, #ef4444);
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.try-another-btn:hover {
+  background: linear-gradient(to right, #ea580c, #dc2626);
+  transform: scale(1.03);
+}
